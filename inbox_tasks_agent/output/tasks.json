@@ -1,0 +1,282 @@
+[
+  {
+    "id": "task-17c4d7d6-6c7b-4681-b1fd-ef9b31d36475",
+    "title": "Call Smrutishree about September banquet package update (due: 6 Sep 2025)",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: Carbon Restro & Banquet Hall"
+  },
+  {
+    "id": "task-65f02089-ff43-42c8-8662-86888dbca0bd",
+    "title": "Prepare 3 reels concepts for Ganesh Puja campaign (due 9/8/2025)",
+    "due_date": "2025-09-08T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: Carbon Restro & Banquet Hall"
+  },
+  {
+    "id": "task-112a91a9-c91a-4166-b784-69edac1fbf4f",
+    "title": "Send September content calendar draft to client by tomorrow",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: Carbon Restro & Banquet Hall"
+  },
+  {
+    "id": "task-239997aa-be72-43e6-9627-6aa1b58782f5",
+    "title": "Please review the following:",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-eddf068c-235d-42c1-9e00-9e6bc1704c4f",
+    "title": "Draft Teachers' Day Odia post copy and send for approval by 5 Sep 2025",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-3ed8ad26-4f3c-4ca2-ac95-8443384d6aaa",
+    "title": "Design Instagram story set (3 frames) – due: 4 Sep 2025",
+    "due_date": "2025-09-04T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-547e9435-253d-4a8c-92b3-2c7346a3266a",
+    "title": "Update website CTA button to 'Book a Free Call'",
+    "due_date": null,
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-ce3e7421-e893-4f12-9150-1426ace573c0",
+    "title": "# Reels Plan – Week 1",
+    "due_date": "2025-09-11T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\reels_plan.md",
+    "summary": "# Reels Plan – Week 1"
+  },
+  {
+    "id": "task-a63af43d-b208-42db-96cd-cd79731f4965",
+    "title": "Shoot ASMR pasta prep – voiceover needed (due: next week)",
+    "due_date": "2025-09-11T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\reels_plan.md",
+    "summary": "# Reels Plan – Week 1"
+  },
+  {
+    "id": "task-25ce6750-1041-4c3c-b401-551c03032b73",
+    "title": "Edit customer testimonial clip – keep under 25s",
+    "due_date": null,
+    "priority": "medium",
+    "source_file": "./examples\\reels_plan.md",
+    "summary": "# Reels Plan – Week 1"
+  },
+  {
+    "id": "task-ba87ed91-f369-4f6b-ab51-b8b03ca3b358",
+    "title": "Post 'before/after' dining area reel – use trending audio",
+    "due_date": null,
+    "priority": "medium",
+    "source_file": "./examples\\reels_plan.md",
+    "summary": "# Reels Plan – Week 1"
+  },
+  {
+    "id": "task-1f70fdec-c8bb-4f04-9022-704371ad4027",
+    "title": "Call Sir about September banquet package update (due: 6 Sep 2025)",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-5e28547c-a0c2-460e-92bf-c2f8e13465cf",
+    "title": "Prepare 3 docs  for  campaign (due 9/9/2025)",
+    "due_date": "2025-09-09T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-bbe42345-d4af-4a22-b8e0-41095d0c5b85",
+    "title": "Send September content calendar draft to client by tomorrow",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-fc73b49b-09f4-4ede-b8bc-2965ad4afa77",
+    "title": "Please review the following:",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-ee393e59-4d81-4758-86fa-6b10eee326ad",
+    "title": "review the codes and send for approval by 5 Sep 2025",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-c8b3b79d-2fa3-4c59-b726-e7fd14d47677",
+    "title": "Design figma  – due: 4 Sep 2025",
+    "due_date": "2025-09-04T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-a8837365-2dba-4252-a3f8-72a2b01a63b1",
+    "title": "Update website CTA button to 'Book a Free Call'",
+    "due_date": null,
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-5d71a7cf-8a62-4e48-aecd-f30e392af9d4",
+    "title": "Call Sir about September banquet package update (due: 6 Sep 2025)",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-f0a3f0a9-3447-4d2f-8c9b-c1fe413030bc",
+    "title": "Prepare 3 reels  for  campaign (due 9/9/2025)",
+    "due_date": "2025-09-09T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-95d65830-d2f6-47a6-9b95-a4f91a58acc8",
+    "title": "Send September content calendar draft to client by tomorrow",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-efc6e687-1132-4cb3-8957-d663dbbf6eab",
+    "title": "Please review the following:",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-76848b28-0fd9-4360-9ba6-86081dbdf808",
+    "title": "review the codes and send for approval by 5 Sep 2025",
+    "due_date": "2025-09-05T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-57e9708c-34bd-4267-9251-ffab7ac88dd6",
+    "title": "Design Instagram story set (3 frames) – due: 4 Sep 2025",
+    "due_date": "2025-09-04T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-954b392f-6039-40e3-9741-bfd2dc07539d",
+    "title": "Update website CTA button to 'Book a Free Call'",
+    "due_date": null,
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-86f587a4-336c-4cde-b922-39a319aadddf",
+    "title": "Please review the following:",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-6aaa80fb-808f-4547-9a9c-d47676309f06",
+    "title": "review the codes and send for approval by 6 Sep 2025",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-67802f8f-d9b7-4fb7-ae34-0518f6a30e2b",
+    "title": "Design Instagram story set (3 frames) – due: 7 Sep 2025",
+    "due_date": "2025-09-07T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-cb2a1433-ddb5-4410-8912-4b1d7c681d22",
+    "title": "Update website CTA button to 'Book a Free Call'",
+    "due_date": null,
+    "priority": "medium",
+    "source_file": "./examples\\email.eml",
+    "summary": "From: bpatra2023@gift.edu.in"
+  },
+  {
+    "id": "task-3580bdac-9b49-4e64-8cec-483a13f3b0ed",
+    "title": "Call Sir about September banquet package update (due: 6 Sep 2025)",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-9e109fe8-df1a-4a6b-b275-046a0862c988",
+    "title": "Prepare 4 reels  for  campaign (due 9/9/2025)",
+    "due_date": "2025-09-09T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-b8a287eb-aa95-45c3-82f3-9eac27e72d70",
+    "title": "Send September content calendar draft to client by tomorrow",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-87740805-8f67-4517-abe4-ccf1cab0ef94",
+    "title": "Call Sir about September banquet package update (due: 7 Sep 2025)",
+    "due_date": "2025-09-07T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-e0e31e1f-805d-4dca-9e0b-abb1ccb8cf51",
+    "title": "Prepare 4 reels  for  campaign (due 9/9/2025)",
+    "due_date": "2025-09-09T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  },
+  {
+    "id": "task-4bd6de68-8553-4762-b89a-5379de1942b7",
+    "title": "Send September content calendar draft to client by tomorrow",
+    "due_date": "2025-09-06T00:00:00+05:30",
+    "priority": "medium",
+    "source_file": "./examples\\client_update.txt",
+    "summary": "Client: sir"
+  }
+]

@@ -65,3 +65,8 @@ state/                   # processed.json
 - Gmail → Inbox: fetch label `Action` and drop `.eml/.txt` here
 - Google Calendar API: create real events w/ reminders
 - Slack Daily Digest: post top tasks every morning 9 AM IST
+
+  ## OUTPUT
+  -when you connect it with your gmail outlook
+  ![WhatsApp Image 2025-09-06 at 16 04 10_3eb44343](https://github.com/user-attachments/assets/ae42d9f7-f029-4a52-9da6-a450b593eb9e)
+

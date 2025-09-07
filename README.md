@@ -68,5 +68,10 @@ state/                   # processed.json
 
   ## OUTPUT
   -when you connect it with your gmail outlook
-  ![WhatsApp Image 2025-09-06 at 16 04 10_3eb44343](https://github.com/user-attachments/assets/ae42d9f7-f029-4a52-9da6-a450b593eb9e)
+
+ ##laptop view
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9daa860e-3994-4106-a280-5a8782f24290" />
+  
+  ##mobile
+    <img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/ae42d9f7-f029-4a52-9da6-a450b593eb9e"/>
 
